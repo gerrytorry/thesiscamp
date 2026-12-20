@@ -1,0 +1,21 @@
+
+> thesiscamp@1.0.0 test:ui
+> playwright test
+
+
+Running 10 tests using 1 worker
+
+(node:9300) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  1 tests\app.spec.js:22:1 › A02/A03/E04: login wajib, tidak ada pendaftaran, subfolder tanpa demo otomatis (14.0s)
+  ok  2 tests\app.spec.js:34:1 › B01: pengajuan tiga judul dan ACC konsisten (11.3s)
+  ok  3 tests\app.spec.js:53:1 › B02/B03/B04/B05/B06/E05: versi, validasi, revisi, ACC, reopen dan teks aman (15.5s)
+  ok  4 tests\app.spec.js:92:1 › C03/C04/C05: bimbingan, pengumuman individu, modul tanpa link (12.2s)
+  ok  5 tests\app.spec.js:120:1 › D01/D03: nilai 0, draft, publikasi dan isolasi (13.7s)
+  ok  6 tests\app.spec.js:148:1 › E01/E02/E04: semua halaman, empat viewport, dark/light, screenshot (17.7s)
+  ok  7 tests\app.spec.js:178:1 › Pengaturan, template, dokumen, modul dan notifikasi melakukan mutasi nyata di demo (10.5s)
+  ok  8 tests\app.spec.js:224:1 › Demo ditolak pada hostname produksi meski query demo=1 (7.5s)
+  ok  9 tests\app.spec.js:236:1 › E02: keyboard, skip link, fokus dialog, Escape dan reduced motion (8.0s)
+  ok 10 tests\network.spec.js:3:1 › E03: mock SDK eksplisit, loading dan mutasi jaringan gagal tidak memberi sukses (9.5s)
+
+  10 passed (2.1m)

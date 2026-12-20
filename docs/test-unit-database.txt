@@ -1,0 +1,30 @@
+
+> thesiscamp@1.0.0 test
+> node --test tests/utils.test.mjs tests/database.test.mjs
+
+▶ Migrasi, RLS tiga identitas, transaksi, publikasi, audit (PostgreSQL lokal)
+  ✔ A02/A03: anon tidak membaca data atau mengeksekusi RPC (23.725ms)
+  ✔ A04/A05/A06: student hanya data sendiri, tidak dapat direct write (88.7273ms)
+  ✔ B01: tiga judul, ACC admin, immutable approved_title (59.6613ms)
+  ✔ B02/B03/B07: HTTPS, submit sekali dan versi terkunci (102.5808ms)
+  ✔ B04/B05/B06/B07: revisi, submit ulang, stale review, ACC, reopen dengan audit (219.947ms)
+  ✔ C01: tanggal dan tenggat WIB, C03: bimbingan (95.9274ms)
+  ✔ C04/C05: pengumuman individu dan modul privat (102.7168ms)
+  ✔ A06/D01/D03: draft dan catatan privat, publikasi hanya pemilik (123.5148ms)
+  ✔ B08: semua 13 target ACC dan task tambahan/penonaktifan tetap utuh (355.1552ms)
+  ✔ Notifikasi privat, akun nonaktif melalui RPC, audit immutable (35.5698ms)
+✔ Migrasi, RLS tiga identitas, transaksi, publikasi, audit (PostgreSQL lokal) (12391.8731ms)
+✔ D01: enam aspek, bobot, nilai 0/100 dan validasi (9.2335ms)
+✔ D02: batas keputusan menggunakan nilai pembulatan yang sama (3.8769ms)
+✔ B08: progres target ACC, bukan jumlah dokumen; nol target (5.3054ms)
+✔ C01/C02: batas WIB, hari 10/11, sebelum mulai, tenggat akhir hari (87.2207ms)
+✔ B03/C06: hanya URL HTTPS tanpa kredensial (1.8273ms)
+✔ D02 regresi: pembulatan desimal 84.95 harus sama dengan PostgreSQL numeric (1.1056ms)
+ℹ tests 17
+ℹ suites 0
+ℹ pass 17
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 13791.1639
